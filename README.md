@@ -43,9 +43,29 @@ An AI-powered document intelligence application built using Retrieval-Augmented 
 ## Project Status
 Development and evaluation in progress.
 
-## Author
+## Project Screenshots
+
+### 1. PDF Text Extraction
+![PDF Extraction](screenshots/pdf_extraction.png)
+
+### 2. FAISS Vector Database
+![FAISS Database](screenshots/faiss_database.png)
+
+### 3. Hybrid Search
+![Hybrid Search](screenshots/hybrid_search.png)
+
+### 4. RAG Question Answering
+![RAG Output](screenshots/rag_output.png)
+
+### 5. Source PDF Page References
+![Source References](screenshots/source_references.png)
+
+## Project Author
 AI/ML & Generative AI Developer
 
 GitHub: https://github.com/david12-23
+
+LinkedIn: https://linkedin.com/in/david-raj-ai
+
 
 LinkedIn: https://linkedin.com/in/david-raj-ai
