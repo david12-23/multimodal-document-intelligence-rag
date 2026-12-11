@@ -68,4 +68,3 @@ GitHub: https://github.com/david12-23
 LinkedIn: https://linkedin.com/in/david-raj-ai
 
 
-LinkedIn: https://linkedin.com/in/david-raj-ai
